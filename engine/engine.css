@@ -1027,6 +1027,16 @@ body {
   transition: opacity var(--visualTransitionMs, 110ms) ease;
 }
 
+/* Мягкая глубина резкости для сюжетного фона; спрайты остаются резкими. */
+.bg, .visual-bg-crossfade {
+  filter: blur(2px);
+}
+
+/* У главного героя Бориса отключена внешняя тень по контуру. */
+.char[data-char-id="boris"] {
+  filter: none;
+}
+
 /* Короткий общий fade-through для батча bg/show/hide перед следующей репликой. */
 .visual-transition-transparent {
   opacity: 0 !important;
